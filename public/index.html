@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Docker Notes</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <p class="eyebrow">Express + MongoDB</p>
+        <h1>Docker Notes</h1>
+        <p class="intro">
+          A tiny app for practicing containers, Compose networking, environment variables, and Mongo volumes.
+        </p>
+
+        <form id="note-form" class="note-form">
+          <label for="note-input">New note</label>
+          <div class="input-row">
+            <input id="note-input" name="text" type="text" maxlength="140" placeholder="Write a short note..." required>
+            <button type="submit">Add</button>
+          </div>
+        </form>
+
+        <div class="status-row">
+          <span id="db-status" class="status">Checking database...</span>
+          <button id="refresh-button" type="button">Refresh</button>
+        </div>
+      </section>
+
+      <section class="notes-section" aria-labelledby="notes-heading">
+        <h2 id="notes-heading">Saved Notes</h2>
+        <ul id="notes-list" class="notes-list"></ul>
+        <p id="empty-state" class="empty-state" hidden>No notes yet. Add one above and watch it persist in MongoDB.</p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
