@@ -8,13 +8,15 @@ A tiny website with:
 
 ## Run Locally
 
-Start MongoDB locally first. By default the app connects to:
+Add your MongoDB settings to `.env`:
 
-```text
-mongodb://localhost:27017
+```env
+MONGO_URL=mongodb://localhost:27017
+PORT=3000
+DB_NAME=notes_app
 ```
 
-Then install dependencies and start the app:
+If you are using local MongoDB, start it first. Then install dependencies and start the app:
 
 ```powershell
 npm.cmd install
@@ -33,4 +35,6 @@ http://localhost:3000
 
 - `PORT`: web server port, defaults to `3000`
 - `MONGO_URL`: MongoDB connection URL, defaults to `mongodb://localhost:27017`
-- `MONGO_DB`: database name, defaults to `notes_app`
+- `DB_NAME`: database name, defaults to `notes_app`
+
+The npm scripts load `.env` automatically when it exists.
